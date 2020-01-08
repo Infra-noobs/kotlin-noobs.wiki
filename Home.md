@@ -4,8 +4,8 @@ Class & Objects
 * Properties and Fields
 * Interfaces
 * Visibility Modifiers
-* Extensions
-* Data Classes
+* Extensions -> 무민
+* Data Classes -> 무민
 * Sealed Classes
 * Generics
 * Nested Classes
