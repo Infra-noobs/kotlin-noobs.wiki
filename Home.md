@@ -1,7 +1,7 @@
 Class & Objects
 
-* Classes and Inheritance
-* Properties and Fields
+* Classes and Inheritance -> 베디
+* Properties and Fields -> 베디
 * Interfaces
 * Visibility Modifiers
 * Extensions -> 무민
@@ -12,8 +12,8 @@ Class & Objects
 * Enum Classes
 * Objects
 * Type Aliases
-* Inline Classes
-* Delegation
+* Inline Classes -> 무민
+* Delegation -> 무민
 * Delegated Properties
 
 Functions & Lambdas
