@@ -10,10 +10,10 @@ Class & Objects
 * Generics
 * Nested Classes
 * Enum Classes
-* Objects
-* Type Aliases
-* Inline Classes -> 무민
-* Delegation -> 무민
+* Objects -> 무민
+* Type Aliases -> 무민
+* Inline Classes
+* Delegation
 * Delegated Properties
 
 Functions & Lambdas
