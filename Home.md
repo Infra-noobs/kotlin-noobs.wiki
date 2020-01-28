@@ -6,10 +6,10 @@ Class & Objects
 * Visibility Modifiers
 * Extensions -> 무민
 * Data Classes -> 무민
-* Sealed Classes
-* Generics
-* Nested Classes
-* Enum Classes
+* Sealed Classes -> 에단
+* Generics -> 에단
+* Nested Classes -> 에단
+* Enum Classes -> 에단
 * Objects -> 무민
 * Type Aliases -> 무민
 * Inline Classes
@@ -19,8 +19,8 @@ Class & Objects
 Functions & Lambdas
 
 * Functions
-* Lambdas
-* Inline Functions
+* Lambdas -> 에단
+* Inline Functions -> 에단
 
 Collections
 * Collections Overview
