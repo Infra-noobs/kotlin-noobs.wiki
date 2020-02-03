@@ -24,8 +24,8 @@ Functions & Lambdas
 
 Collections
 * Collections Overview
-* Constructing Collections
-* Iterators
+* Constructing Collections -> 무민
+* Iterators -> 무민
 * Ranges and Progressions
 * Sequences
 * Operations Overview
