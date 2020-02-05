@@ -28,14 +28,14 @@ Collections
 * Iterators -> 무민
 * Ranges and Progressions
 * Sequences
-* Operations Overview
-* Transformations
-* Filtering
-* Plus and Minus Operators
-* Grouping
-* Retrieving Collection Parts
-* Retrieving Single Elements
-* Ordering
+* Operations Overview -> 에단
+* Transformations -> 에단
+* Filtering -> 무민
+* Plus and Minus Operators -> 무민
+* Grouping -> 해리
+* Retrieving Collection Parts -> 해리
+* Retrieving Single Elements -> 배디
+* Ordering -> 배디
 * Aggregate Operations
 * Collection Write Operations
 * List Specific Operations
