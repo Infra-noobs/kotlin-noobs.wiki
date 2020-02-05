@@ -34,8 +34,8 @@ Collections
 * Plus and Minus Operators -> 무민
 * Grouping -> 해리
 * Retrieving Collection Parts -> 해리
-* Retrieving Single Elements -> 배디
-* Ordering -> 배디
+* Retrieving Single Elements -> 베디
+* Ordering -> 베디
 * Aggregate Operations
 * Collection Write Operations
 * List Specific Operations
